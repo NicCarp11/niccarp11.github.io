@@ -1,7 +1,7 @@
 % Compile with: lualatex cv.tex
 \documentclass[11pt]{article}
 
-\usepackage[top=0.55in, bottom=0.45in, left=0.8in, right=0.8in]{geometry}
+\usepackage[top=0.5in, bottom=0.42in, left=0.8in, right=0.8in]{geometry}
 \usepackage{fontspec}
 \usepackage{xcolor}
 \usepackage{amssymb}
@@ -57,7 +57,7 @@
 
 % ---- Section headings: bold mono title, rule on the same line -------------
 \newcommand{\cvsection}[1]{%
-  \vspace{6pt}%
+  \vspace{5pt}%
   \noindent{\mono\fontsize{14}{16}\selectfont\bfseries\textcolor{ink}{#1}}%
   \hspace{9pt}{\color{rulecol}\leaders\vrule height 0.95ex depth -0.85ex\hfill\kern0pt}\par%
   \vspace{3.5pt}%
@@ -210,7 +210,7 @@ Mapping of convolutional neural network algorithms onto CGRA architectures, in c
 \begin{cvlist}[C]
 \item Synapse: Decoupling Protocol, Topology, and Policy for Automated Synthesis of Coherence Controllers\\
 \authors{\me, Anatole Lefort, David Schall, Julian Pritzi, Pramod Bhatotia}\\
-\venue{IEEE/ACM MICRO 2026}\ \ {\textcolor{accent}{$\bigstar$}}\,\textbf{Distinguished Paper Award Candidate}
+\venue{IEEE/ACM MICRO 2026}\ \ {\textcolor{accent}{$\bigstar$}}\,\textbf{Distinguished Paper Award, Honorable Mention}
 
 \item vCXLGen: Automated Synthesis and Verification of CXL Bridges for Heterogeneous Architectures\\
 \authors{Anatole Lefort\textsuperscript{*}, Julian Pritzi\textsuperscript{*}, \me, David Schall, Simon Dittrich, Soham Chakraborty, Nicolai Oswald, Pramod Bhatotia \textcolor{faint}{(\textsuperscript{*}equal contribution)}}\\
@@ -247,36 +247,38 @@ Mapping of convolutional neural network algorithms onto CGRA architectures, in c
 \cvsection{Talks}
 \entry{Synapse: Decoupling Protocol, Topology, and Policy for Automated Synthesis of Coherence Controllers}{2026}{\authors{IEEE/ACM MICRO 2026, Athens, Greece}}
 
-\vspace{3pt}
+\vspace{1.5pt}
 \entry{Automated Synthesis of Verified CXL Bridges for Heterogeneous Architectures}{2026}{\authors{DFG SPP 2377 ``Disruptive Memory Technologies'' Annual Meeting, Dresden, Germany}}
 
-\vspace{3pt}
+\vspace{1.5pt}
 \entry{ProtoSLICC: Automated Synthesis of Gem5-based Cache Coherence Controllers}{2025}{\authors{gem5 Workshop @ ISCA 2025, Tokyo, Japan}}
 
 \cvsection{Academic Service}
-\entry{Artifact Evaluation Committee}{2026}{\authors{ACM ASPLOS 2026 \textcolor{faint}{\textperiodcentered} IEEE/ACM MICRO 2026}}
+\row{\textbf{Artifact Evaluation Committee}\ \ \authors{ACM ASPLOS 2026 \textcolor{faint}{\textperiodcentered} IEEE/ACM MICRO 2026}}{2026}
 
 \cvsection{Teaching Experience}
 \row{Introduction to Software Engineering (EIST) \textit{--- Exam Team}}{2024--2026}
 \row{Systems Programming \textit{--- Course Organizer}}{2026--2027}
 
 \cvsection{Student Supervision}
+\entry{FPGA-Based Prototyping of CXL Message Communication}{WS 2026/27}{\authors{Christoph Britsch --- M.Sc. Guided Research}}
+\vspace{1.5pt}
 \entry{Disaggregated, Vendor-Generic APUs with CXL}{SS 2025}{\authors{Victor Fritz Trost --- B.Sc. Thesis}}
 
 \cvsection{Honors and Awards}
-\award{Distinguished Paper Award Candidate}{2026}{IEEE/ACM MICRO 2026\\ Synapse: Decoupling Protocol, Topology, and Policy for Automated Synthesis of Coherence Controllers}
-\vspace{3pt}
+\award{Distinguished Paper Award, Honorable Mention}{2026}{IEEE/ACM MICRO 2026\\ Synapse: Decoupling Protocol, Topology, and Policy for Automated Synthesis of Coherence Controllers}
+\vspace{1.5pt}
 \award{Student Travel Grant}{2026}{IEEE/ACM MICRO 2026}
-\vspace{3pt}
+\vspace{1.5pt}
 \award{Best Paper Award}{2026}{ACM ASPLOS 2026\\ vCXLGen: Automated Synthesis and Verification of CXL Bridges for Heterogeneous Architectures}
-\vspace{3pt}
+\vspace{1.5pt}
 \award{Induction in IEEE-HKN (Mu Nu Chapter)}{2022}{Politecnico di Torino}
 
 \cvsection{Skills and Interests}
 \rowfull{\textit{Programming languages}\ \ {\mono\small C/C++ \textcolor{faint}{\textperiodcentered} Verilog HDL \textcolor{faint}{\textperiodcentered} VHDL \textcolor{faint}{\textperiodcentered} Python \textcolor{faint}{\textperiodcentered} Shell script \textcolor{faint}{\textperiodcentered} \LaTeX{} \textcolor{faint}{\textperiodcentered} Matlab}}
-\vspace{3pt}
+\vspace{1.5pt}
 \rowfull{\textit{Development}\ \ {\mono\small Unix/Linux \textcolor{faint}{\textperiodcentered} gem5 simulator \textcolor{faint}{\textperiodcentered} FPGA \textcolor{faint}{\textperiodcentered} CUDA \textcolor{faint}{\textperiodcentered} RDMA}}
-\vspace{3pt}
+\vspace{1.5pt}
 \rowfull{\textit{Other interests}\ \ {\mono\small Skiing \textcolor{faint}{\textperiodcentered} Tennis \textcolor{faint}{\textperiodcentered} Football \textcolor{faint}{\textperiodcentered} Basketball \textcolor{faint}{\textperiodcentered} Padel \textcolor{faint}{\textperiodcentered} Volleyball \textcolor{faint}{\textperiodcentered} Piano \textcolor{faint}{\textperiodcentered} Flute}}
 
 \end{document}
